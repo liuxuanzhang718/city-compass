@@ -9,10 +9,10 @@
 <meta property="og:description" content="从一顿早餐到一年四季，哪座城最合你心意？">
 <meta property="og:image" content="https://liuxuanzhang718.github.io/city-compass/bay.webp">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="compass-4032fad3.css">
-<script defer src="compass-55ea48c5.js"></script>
+<link rel="stylesheet" href="entry-c8c2ee6546f1.css">
+<script defer src="entry-b7372de34159.js"></script>
 </head>
-<body>
+<body class="locked">
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
 <symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10.5 6-4m-6 7 6 4"/></symbol>
 <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.9 2.2c-1.2.9-1.9 1-1.9 2.4m0 3h.01"/></symbol>
@@ -24,8 +24,8 @@
 </svg>
 <picture id="scene"><source media="(max-aspect-ratio: 4/5)" srcset="trip.webp"><img src="bay.webp" alt="" fetchpriority="high"></picture>
 <header>
-<button class="brand" data-act="home" aria-label="城市漫游，返回首页"><img src="mark.svg" alt="" width="41" height="41">城市漫游<span class="edition">经典版</span></button>
-<nav aria-label="测试工具">
+<button class="brand" disabled data-act="home" aria-label="城市漫游，返回首页"><img src="mark.svg" alt="" width="41" height="41">城市漫游<span class="edition">经典版</span></button>
+<nav hidden aria-label="测试工具">
 <button data-act="about"><svg aria-hidden="true"><use href="#info"/></svg>测试说明</button>
 <button data-act="share" aria-label="分享测试" title="分享测试"><svg aria-hidden="true"><use href="#share"/></svg></button>
 </nav>
@@ -34,7 +34,15 @@
 <section id="home">
 <h1>寻找你的<span>天选城市<svg viewBox="0 0 300 21" preserveAspectRatio="none" aria-hidden="true"><path d="M3 16 Q116 -7 294 6 Q306 9 295 13 Q150 8 5 21Z"/></svg></span></h1>
 <p>从一顿早餐到一年四季，哪座城最合你心意？</p>
-<div class="start-buttons"><button id="start" class="primary" data-act="start"><svg aria-hidden="true"><use href="#plane"/></svg><span>开始测试</span></button></div>
+<form id="invite" novalidate autocomplete="off">
+  <div class="ticket">
+    <label for="invite-code"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4Z"/><path d="M15.5 6v2m0 3v2m0 3v2"/></svg><span>入场码</span></label>
+    <input type="text" id="invite-code" placeholder="请输入入场码" aria-describedby="entry-status" required autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="64" enterkeyhint="go">
+    <button type="submit" class="primary" id="enter">进入测试</button>
+  </div>
+  <div id="entry-status" role="status" aria-live="polite">请向邀请你的人获取入场码</div>
+</form>
+<div class="start-buttons" hidden><button id="start" class="primary" data-act="start"><svg aria-hidden="true"><use href="#plane"/></svg><span>开始测试</span></button></div>
 <div class="facts"><span><svg aria-hidden="true"><use href="#list"/></svg>37 道题</span><span>45 座城</span><span><svg aria-hidden="true"><use href="#clock"/></svg>约 4 分钟</span></div>
 <noscript>请开启浏览器的 JavaScript 功能后答题。</noscript>
 </section>

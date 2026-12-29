@@ -417,3 +417,31 @@ body[data-mode="results"] #work:has(.postcard){animation:unfold .3s ease-out bot
 .analysis .basis{margin-bottom:.6rem}
 .jump{flex-wrap:wrap;row-gap:0}
 @media(max-width:370px){.jump{column-gap:.8rem}.jump button{font-size:.85rem}}
+
+/* Code entry */
+#invite{width:min(91%,478px);margin:auto}
+.ticket{display:flex;align-items:center;padding:5px 5px 6px 16px;background:#fffefa;border-radius:32px;border:1px solid #fff;box-shadow:0 5px 16px #12395520;gap:8px}
+.ticket label{color:var(--sea);display:flex;align-items:center;gap:7px;font-size:1rem;font-weight:650;white-space:nowrap}
+.ticket label svg{width:23px;height:23px;transform:rotate(-15deg)}
+.ticket input{min-width:0;flex:1;border:none;color:#103d4a;font:650 1.08rem/1.4 var(--font-body);background:none;letter-spacing:.05em;padding:8px 4px;border-radius:0;text-transform:uppercase}
+.ticket input::placeholder{color:#586c73;font-weight:400;font-size:1rem;letter-spacing:normal}
+.ticket input:focus{outline:none}
+.ticket:focus-within{outline:3px solid var(--sea);outline-offset:2px}
+.ticket:has([aria-invalid=true]){outline:2px solid #a5341c}
+#enter{font-size:1rem;min-height:44px;padding:0 20px;border-radius:30px;white-space:nowrap}
+#entry-status{font-size:.91rem;color:#234c55;margin:12px auto 0;line-height:1.5}
+#entry-status.warn{color:#8b240c;background:#fffefaeb;border-radius:16px;width:fit-content;max-width:100%;padding:2px 12px;font-weight:600}
+body.locked #home{top:max(32svh,217px)}
+body.locked #home p{margin:1.1em auto 1.4em}
+body.locked .facts{margin-top:14px}
+body.locked .brand{cursor:default;opacity:1}
+@media(max-width:520px){
+ .ticket label span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .ticket{padding-left:13px;gap:4px}
+ #invite{width:95%}
+ #enter{padding-inline:15px}
+ .ticket input{font-size:1rem;letter-spacing:.025em}
+}
+@media(max-aspect-ratio:4/5){body.locked #home{top:max(27svh,202px)}}
+@media(max-width:358px){.ticket label svg{display:none}#enter{padding-inline:12px}.ticket input{padding-inline:0;letter-spacing:0}}
+@media(max-height:560px) and (min-aspect-ratio:4/5){body.locked #home{top:max(37svh,156px)}body.locked #home p{display:none}body.locked #home h1{margin-bottom:14px}body.locked .facts{display:none}}
